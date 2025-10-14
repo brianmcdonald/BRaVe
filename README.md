@@ -1,3 +1,3 @@
 # BRaVE
 
-A simple landing page for the BRaVE project.
+The landing page for the BRaVE project.
